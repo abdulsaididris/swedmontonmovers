@@ -509,25 +509,85 @@ h3 { font-size: 1.75rem; }
 
 /* Responsive */
 @media (max-width: 768px) {
+  body {
+    word-wrap: break-word;
+    overflow-x: hidden;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
   .header .container {
     flex-direction: column;
     gap: 15px;
   }
+  
   .nav-links {
     flex-wrap: wrap;
     justify-content: center;
+    gap: 15px;
   }
+  
+  .hero {
+    padding: 40px 0;
+  }
+
   .hero h1 {
-    font-size: 2.5rem;
+    font-size: 2.2rem;
   }
+
+  .hero-content {
+    text-align: center;
+  }
+
   .hero-buttons {
     flex-direction: column;
+    gap: 15px;
   }
+
+  .hero-images {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .img-large {
+    width: 100%;
+    height: auto;
+    max-height: 250px;
+  }
+
+  .hero-img-col {
+    width: 100%;
+    flex-direction: row;
+  }
+
+  .img-small {
+    width: 50%;
+    height: auto;
+    max-height: 150px;
+  }
+
   .quote-wrapper {
     flex-direction: column;
   }
+
+  .quote-form {
+    padding: 20px;
+    width: 100%;
+  }
+
   .form-row {
     flex-direction: column;
     gap: 0;
+  }
+
+  .blog-content {
+    padding: 20px;
+  }
+
+  .blog-content h3 {
+    font-size: 1.5rem;
   }
 }
